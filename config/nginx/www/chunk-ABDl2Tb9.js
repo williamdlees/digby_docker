@@ -1,0 +1,3 @@
+function y(s,a,n){s.querySelectorAll(`.yaxislayer-above text`).forEach(t=>{let c=Array.from(t.childNodes).filter(r=>r.nodeType===3).map(r=>r.nodeValue??``).join(``).trim(),l=a.get(c),o=t.querySelector(`title`),e=t;if(e.onclick=l&&n?()=>n(l):null,e.onclick&&(e.style.pointerEvents=`all`,e.style.cursor=`pointer`),!l||l===c){o?.remove(),e.onclick||e.style.removeProperty(`cursor`);return}let i=o??t.ownerDocument.createElementNS(`http://www.w3.org/2000/svg`,`title`);i.textContent=l,o||t.appendChild(i),e.style.pointerEvents=`all`,e.style.cursor=e.onclick?`pointer`:`help`})}export{y as t};
+//# debugId=cc868ae0-a9cb-53ea-8f81-80c803220413
+//# sourceMappingURL=chunk-ABDl2Tb9.js.map

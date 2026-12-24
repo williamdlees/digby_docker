@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["angular:styles/component:css;5172be9c81a93f18;D:\\Research\\digby\\src\\app\\dash-qtl\\qtl-genotype-counts\\qtl-genotype-counts.component.ts"],
+  "sourcesContent": ["\n    .none { margin: 0.4rem 0 0; font-size: 0.78rem; color: var(--vdj-muted, #5f6368); }\n  "],
+  "mappings": "AACI,CAAC,KADL,OACoB,MAAO,EAAE,EAAG,UAAW,OAAS,MAAO,IAAI,WAAW,EAAE,QAAU",
+  "names": []
+}
